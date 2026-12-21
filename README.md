@@ -46,10 +46,10 @@ Right-click files or folders in Windows to send them to a CNC memory card throug
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=cs,cpp,python,dotnet,windows,cloudflare" alt="C#, C++, Python, .NET, Windows, Cloudflare">
-
-**Engineering** · Siemens NX · NX Open · AutoCAD · AutoLISP  
-**Desktop and web** · C# · C++ · Python · WPF · Cloudflare Workers
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img width="100%" src="assets/stack-light.svg" alt="cad/cam — Siemens NX, NX Open, AutoCAD, NC Explorer. languages — C#, C++, Python, AutoLISP. desktop — Windows, .NET, WPF. cloud — Cloudflare Workers">
+</picture>
 
 ## Latest releases
 
