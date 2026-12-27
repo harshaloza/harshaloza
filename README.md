@@ -15,33 +15,35 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://harshaloza.design/"><img width="100%" src="assets/plate0.svg" alt="NEXORA"></a><br>
-<b><a href="https://harshaloza.design/">NEXORA</a></b> · <sub>Siemens NX</sub><br>
-Install and license my NX tools for batch renaming CAM operations, generating setup sheets and preparing material lists.<br>
-<sub><a href="https://github.com/harshaloza/HARSHAL-OZA-LICENSE-MANAGER/releases">Windows installer</a></sub>
+<a href="https://harshaloza.design/"><img src="assets/dashboard.png" width="100%" alt="NEXORA licence dashboard"></a>
+<br><b><a href="https://harshaloza.design/">NEXORA</a></b> · <sub>Siemens NX</sub>
+<br>Install and manage NX tools for renaming CAM operations, preparing material lists and generating setup sheets.
+<br><sub><a href="https://harshaloza.design/">Website</a> · <a href="https://github.com/harshaloza/HARSHAL-OZA-LICENSE-MANAGER/releases">Download</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/harshaloza/nx-version-recovery-engine"><img width="100%" src="assets/plate1.svg" alt="NX 12 to NX 10"></a><br>
-<b><a href="https://github.com/harshaloza/nx-version-recovery-engine">NX Version Recovery Engine</a></b> · <sub>C#</sub><br>
-Saved an NX 10 part in NX 12? Recover its geometry and some editable features in a new NX 10 part.<br>
-<sub><a href="https://github.com/harshaloza/nx-version-recovery-engine">Source code</a></sub>
+<a href="https://github.com/harshaloza/Nexora-AutoCAD-Plugin"><img src="assets/toolbar.png" width="100%" alt="AutoCAD toolbar guide"></a>
+<br><b><a href="https://github.com/harshaloza/Nexora-AutoCAD-Plugin">NEXORA AutoCAD Plugin</a></b> · <sub>AutoLISP · AutoCAD 2007</sub>
+<br>Prepare wire-cut profiles, preview the wire path and export a DXF with taper annotations.
+<br><sub><a href="https://github.com/harshaloza/Nexora-AutoCAD-Plugin/blob/main/Docs/Toolbar.png">Toolbar guide</a> · <a href="https://github.com/harshaloza/Nexora-AutoCAD-Plugin">Code</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/harshaloza/NexoraPrinterLAN"><img width="100%" src="assets/printer.png" alt="NexoraPrinterLAN dashboard"></a><br>
-<b><a href="https://github.com/harshaloza/NexoraPrinterLAN">NexoraPrinterLAN</a></b> · <sub>C#</sub><br>
-Send a print job to a printer connected to another Windows PC on the same network.
+<a href="https://github.com/harshaloza/NexoraPrinterLAN"><img src="assets/printer.png" width="100%" alt="NexoraPrinterLAN dashboard"></a>
+<br><b><a href="https://github.com/harshaloza/NexoraPrinterLAN">NexoraPrinterLAN</a></b> · <sub>C# · Windows</sub>
+<br>Print from one PC using a printer connected to another PC on the same network.
+<br><sub><a href="https://github.com/harshaloza/NexoraPrinterLAN/releases">Download</a> · <a href="https://github.com/harshaloza/NexoraPrinterLAN">Code</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/harshaloza/VMC-Mitsubishi-M80-NC-Uploader"><img width="100%" src="assets/upload.png" alt="Mitsubishi uploader window"></a><br>
-<b><a href="https://github.com/harshaloza/VMC-Mitsubishi-M80-NC-Uploader">Mitsubishi M80 NC Uploader</a></b> · <sub>C#</sub><br>
-Right-click files or folders in Windows to send them to a CNC memory card through NC Explorer.
+<a href="https://github.com/harshaloza/VMC-Mitsubishi-M80-NC-Uploader"><img src="assets/upload.png" width="100%" alt="M80 NC Uploader window"></a>
+<br><b><a href="https://github.com/harshaloza/VMC-Mitsubishi-M80-NC-Uploader">Mitsubishi M80 NC Uploader</a></b> · <sub>C# · Windows</sub>
+<br>Right-click files or folders in Windows to send them to a Mitsubishi CNC memory card through NC Explorer.
+<br><sub><a href="https://github.com/harshaloza/VMC-Mitsubishi-M80-NC-Uploader/releases">Download</a> · <a href="https://github.com/harshaloza/VMC-Mitsubishi-M80-NC-Uploader">Code</a></sub>
 </td>
 </tr>
 </table>
 
-- **[NEXORA AutoCAD Plugin](https://github.com/harshaloza/Nexora-AutoCAD-Plugin)** prepares wire-cut profiles, adds taper annotations and exports DXF files.
+- **[NX Version Recovery Engine](https://github.com/harshaloza/nx-version-recovery-engine)** recovers geometry and some editable features from NX 10 parts saved in NX 12.
 - **[LAN Doorbell](https://github.com/harshaloza/lan-doorbell)** lets you ring another PC on the local network and get a quick reply.
 
 ## Stack
