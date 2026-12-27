@@ -7,7 +7,9 @@
   I’m Harshal. I design plastic moulds in Rajkot and write software for the shop floor.<br>
   <a href="https://harshaloza.design/">MouldXpert Technologies</a> · <a href="https://harshaloza.design/contact/">Contact me</a><br><br>
   <img src="https://komarev.com/ghpvc/?username=harshaloza&amp;label=profile%20views&amp;color=bb3822&amp;style=flat-square" alt="Profile views"><br>
-  <sub>On GitHub since February 2019</sub>
+  <!-- github:start -->
+  <sub>Joined GitHub 7 years ago · 108 contributions in the last 7 days</sub>
+  <!-- github:end -->
 </p>
 
 ## Built
